@@ -22,7 +22,7 @@ n6 = eval(input("Enter a number --> "))
 total += n6
 print("The number will be added")
 n7 = eval(input("Enter a number --> "))
-total = total /2
+total = total /n7
 print("The number will be divided")
 
 
